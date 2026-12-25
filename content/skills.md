@@ -11,7 +11,6 @@
 ## Frontend
 * JavaScript
 * jQuery
-* Livewire
 * HTML
 * CSS
 

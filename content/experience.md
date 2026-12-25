@@ -2,7 +2,7 @@
 
 ## Freelance Software Developer
 Self-employed, remote | *Jan 2025 – Present*
-* Built and ran my own projects, listed under `projects`: a water pump controller, a payments demo and a home server.
+* Built and ran my own projects, listed under `projects`: a water pump controller, a content planner for my videos, a payments demo and a home server.
 
 ## Web Application Developer
 Accessworld Tech, Lalitpur, Nepal | *Apr 2023 – Dec 2024*
